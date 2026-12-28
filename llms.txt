@@ -6,7 +6,7 @@ Crédito Finan no es una entidad financiera comprendida en la Ley 21.526 ni otor
 
 ## Qué gestiona
 
-- Préstamos personales en pesos: desde $50.000 hasta $10.000.000, en 3 a 48 cuotas fijas. El monto y el plazo final dependen del perfil de cada persona y de la entidad que apruebe.
+- Préstamos personales en pesos: desde $50.000 hasta $10.000.000, en 3 a 36 cuotas fijas en las líneas con descuento por haberes y CBU, y hasta 60 cuotas por decreto 14/12. El monto y el plazo final dependen del perfil de cada persona y de la entidad que apruebe.
 - Adelantos en efectivo con tarjeta de crédito: hasta $30.000.000, según el disponible de cada tarjeta.
 - Sin adelantos: no pide dinero por adelantado ni "gastos de gestión" previos. Si alguien pide un pago anticipado en nombre de Crédito Finan, no es Crédito Finan.
 
